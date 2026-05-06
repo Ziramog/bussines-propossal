@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "nombre": "Propuesta_Wolfim",
+    "fecha": "Mayo 2026"
+  },
+  "header": {
+    "tagline": "Creamos depredadores"
+  },
+  "hero": {
+    "tag": "Propuesta Comercial",
+    "titulo": "Tu sitio debería cerrar clientes.",
+    "subtitulo": "Sin fricción. Sin excusas. Solo resultados.",
+    "cliente": "Farias & Asociados",
+    "ubicacion": "San Francisco",
+    "entrega": "2 semanas"
+  },
+  "diagnostico": {
+    "titulo": "Lo que está costando clientes",
+    "intro": "Cada día con el sitio actual es una consulta menos. Estos son los problemas que no ves — pero tus competidores sí.",
+    "cards": [
+      {
+        "numero": "01",
+        "problema": "Template genérico",
+        "descripcion": "El sitio no se diferencia de ningún otro. Los clientes lo olvidan antes de cerrar la pestaña.",
+        "visible": true
+      },
+      {
+        "numero": "02",
+        "problema": "Cero adaptación móvil",
+        "descripcion": "La zona se busca desde el celular. Si la experiencia falla, el cliente pasa al siguiente.",
+        "visible": true
+      },
+      {
+        "numero": "03",
+        "problema": "Sin fotos de calidad",
+        "descripcion": "No se puede tener una visión clara de la propiedad. Sin fotos de calidad, la confianza se desploma.",
+        "visible": true
+      },
+      {
+        "numero": "04",
+        "problema": "Contactar es difícil",
+        "descripcion": "WhatsApp y teléfono escondidos. Cada clic extra es un cliente que se va sin dejar datos.",
+        "visible": true
+      },
+      {
+        "numero": "05",
+        "problema": "Filtros que confunden",
+        "descripcion": "Más opciones no es mejor. El usuario se pierde y termina cerrando el navegador.",
+        "visible": true
+      },
+      {
+        "numero": "06",
+        "problema": "Sin contenido de confianza",
+        "descripcion": "Testimonios de clientes satisfechos ausentes. Sin reseñas ni prueba social, la credibilidad se desploma.",
+        "visible": true
+      },
+      {
+        "numero": "07",
+        "problema": "Navegación confusa",
+        "descripcion": "Sin breadcrumb ni estructura clara. El usuario no sabe dónde está ni cómo volver.",
+        "visible": true
+      },
+      {
+        "numero": "08",
+        "problema": "Búsqueda sin autocompletado",
+        "descripcion": "El usuario tiene que escribir completo y esperar. Sin sugerencias, la búsqueda se siente lenta.",
+        "visible": true
+      },
+      {
+        "numero": "09",
+        "problema": "Sin info del barrio",
+        "descripcion": "Amenities, servicios y contexto de la zona ausentes. Sin información extra, la propiedad no se destaca.",
+        "visible": true
+      },
+      {
+        "numero": "10",
+        "problema": "Sin chat en tiempo real",
+        "descripcion": "El cliente quiere resolver dudas al momento. Sin chat integrado, la consulta se enfría y se pierde.",
+        "visible": true
+      }
+    ],
+    "highlight": {
+      "texto": "El sitio actual es un directorio.",
+      "subtexto": "Farias & Asociados necesita una herramienta de ventas — que transmita autoridad, que guíe y que cierre consultas."
+    }
+  },
+  "solucion": {
+    "titulo": "Wolfim.",
+    "subtitulo": "Un sitio que vende.",
+    "intro": "funcionalidades construidas alrededor de un solo objetivo: que el visitante consulte.",
+    "numero": "10",
+    "features": [
+      { "titulo": "Identidad visual a medida", "descripcion": "No más plantillas. Diseño creado para el cliente.", "icono": "layers", "visible": true },
+      { "titulo": "Hero con video de fondo", "descripcion": "Primera impresión que impacta.", "icono": "video", "visible": true },
+      { "titulo": "Buscador con filtros inteligentes", "descripcion": "El cliente encuentra lo que busca en segundos.", "icono": "search", "visible": true },
+      { "titulo": "Galería de fotos por propiedad", "descripcion": "Recorrido visual completo.", "icono": "image", "visible": true },
+      { "titulo": "Formulario + registro de leads", "descripcion": "Capturamos datos útiles, no ruido.", "icono": "mail", "visible": true },
+      { "titulo": "Tecnología Next.js", "descripcion": "Carga ultra-rápida. Mejor posicionamiento.", "icono": "zap", "visible": true },
+      { "titulo": "Mapa interactivo + Street View", "descripcion": "Explorá la zona sin salir del sitio.", "icono": "map", "visible": true },
+      { "titulo": "Botón WhatsApp flotante", "descripcion": "Siempre visible. Sin salir de la página.", "icono": "message-circle", "visible": true },
+      { "titulo": "Panel admin de propiedades", "descripcion": "Alta, baja y actualización sin depender de nadie.", "icono": "grid", "visible": true },
+      { "titulo": "SEO local optimizado", "descripcion": "Mejor visibilidad en búsquedas locales.", "icono": "globe", "visible": true },
+      { "titulo": "Efectos parallax en scroll", "descripcion": "Experiencia visual premium.", "icono": "layers-2", "visible": true },
+      { "titulo": "Navegación personalizada", "descripcion": "Estructura que guía, no que confunde.", "icono": "menu", "visible": true },
+      { "titulo": "Búsqueda con autocompletado", "descripcion": "Sugerencias inteligentes mientras escribís. Más rápido, más fácil.", "icono": "search", "visible": true },
+      { "titulo": "Filtros por barrio y amenities", "descripcion": "Dormitorios, garages, pileta, Quincho. Filtros que importan.", "icono": "filter", "visible": true },
+      { "titulo": "Recorrido virtual 360°", "descripcion": "Fotos inmersivas por cada propiedad. El cliente se siente adentro.", "icono": "camera", "visible": true },
+      { "titulo": "PWA instalable", "descripcion": "Tu sitio como app en el celular del cliente. Siempre visible, siempre accesible.", "icono": "smartphone", "visible": true },
+      { "titulo": "Chat en tiempo real", "descripcion": "Conversación instantánea con los asesores. Sin fricción, sin delays.", "icono": "message-square", "visible": true },
+      { "titulo": "Testimonios Google integrados", "descripcion": "Reseñas reales de Google visibles en el sitio. Prueba social instantánea.", "icono": "star", "visible": true },
+      { "titulo": "Guardado de búsquedas", "descripcion": "El cliente guarda su búsqueda y recibe alertas cuando aparecen propiedades nuevas.", "icono": "bookmark", "visible": true }
+    ],
+    "tech": "Next.js — la misma tecnología de los sitios más rápidos del mundo."
+  },
+  "precios": {
+    "titulo": "Precios claros.",
+    "subtitulo": "Sin letra chica.",
+    "intro": "Lo que ves es lo que pagás. Sin sorpresas, sin permanencia forzada.",
+    "sitio": {
+      "label": "Pago único",
+      "titulo": "Sitio web profesional",
+      "descripcion": "Diseño + desarrollo + panel de administración",
+      "precio": "Desde USD 300",
+      "nota": "Pago único · 50% adelantado",
+      "items": [
+        { "texto": "Diseño a medida", "visible": true },
+        { "texto": "funcionalidades", "visible": true },
+        { "texto": "Panel admin incluido", "visible": true },
+        { "texto": "Entrega en 2 semanas", "visible": true }
+      ]
+    },
+    "mantenimiento": {
+      "label": "Recurrente",
+      "titulo": "Mantenimiento mensual",
+      "descripcion": "Todo incluido. Vos te enfocás en vender.",
+      "precio": "USD 25/mes",
+      "nota": "Sin permanencia · Cancelás cuando quieras",
+      "items": [
+        { "texto": "Hosting + SSL incluido", "visible": true },
+        { "texto": "Soporte técnico <24hs", "visible": true },
+        { "texto": "Backups automáticos", "visible": true },
+        { "texto": "Alta/baja de propiedades", "visible": true },
+        { "texto": "Actualización de precios", "visible": true },
+        { "texto": "Cambios menores de diseño", "visible": true },
+        { "texto": "Dominio incluido", "visible": true },
+        { "texto": "Reporte mensual de visitas", "visible": true }
+      ]
+    },
+    "googleAds": {
+      "label": "Opcional",
+      "titulo": "Google Ads",
+      "descripcion": "Tráfico calificado desde el día 1",
+      "precio": "Desde USD 80/mes",
+      "setup": "Setup único: USD 150",
+      "nota": "Presupuesto Google aparte",
+      "items": [
+        { "texto": "Keywords inmobiliarias zona San Francisco", "visible": true },
+        { "texto": "Campañas optimizadas", "visible": true },
+        { "texto": "Reportes + ajustes mensuales", "visible": true },
+        { "texto": "Presupuesto Google: USD 30-400", "visible": true }
+      ],
+      "extra": "El presupuesto de Google se paga directo a Google. Sin recargos."
+    }
+  },
+  "entrega": {
+    "titulo": "Condiciones de entrega",
+    "intro": "Simple, directo y sin compromisos innecesarios.",
+    "items": [
+      { "valor": "2 Sem", "titulo": "Plazo de entrega", "descripcion": "Dos semanas desde confirmación y adelanto." },
+      { "valor": "50%", "titulo": "Adelanto", "descripcion": "La mitad para comenzar. El resto al entregar." },
+      { "valor": "∞", "titulo": "Sin permanencia", "descripcion": "El mantenimiento se cancela cuando quieras, sin penalidades." },
+      { "valor": "✓", "titulo": "Contrato simple", "descripcion": "Acuerdo claro y por escrito. Sin cláusulas ocultas." }
+    ]
+  },
+  "pasos": {
+    "titulo": "Próximos pasos",
+    "intro": "Confirmás hoy, arrancamos mañana.",
+    "items": [
+      { "numero": "01", "titulo": "Confirmar interés", "descripcion": "WhatsApp, llamada o mensaje. En menos de 24hs coordinamos." },
+      { "numero": "02", "titulo": "Enviar accesos", "descripcion": "Acceso al dominio actual para planificar la transición." },
+      { "numero": "03", "titulo": "Compartir propiedades", "descripcion": "Fotos y datos de cada inmueble. Nosotros cargamos todo." },
+      { "numero": "04", "titulo": "50% + arrancamos", "descripcion": "Adelanto confirmado y el proyecto comienza." }
+    ]
+  },
+  "cta": {
+    "tag": "¿Arrancamos?",
+    "titulo": "El sitio que tenés hoy no está generando resultados.",
+    "linea1": "Este está diseñado para hacerlo.",
+    "linea2": "Cada día sin él es una oportunidad que se pierde.",
+    "whatsapp": "543513157202",
+    "boton": "Contactar por WhatsApp"
+  },
+  "footer": {
+    "meta": "Propuesta preparada para Farias & Asociados · Mayo 2026"
+  }
+}
